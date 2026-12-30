@@ -1,0 +1,19 @@
+@import '../index.css';
+
+html.plain,
+html.plain body,
+html.plain #root {
+  height: auto;
+  background: var(--color-parchment);
+  color: var(--color-ink);
+  overscroll-behavior: auto;
+}
+html.plain {
+  scroll-behavior: smooth;
+  scroll-padding-top: 1.5rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.plain {
+    scroll-behavior: auto;
+  }
+}

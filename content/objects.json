@@ -1,0 +1,54 @@
+{
+  "map": {
+    "label": "the map",
+    "kicker": "Where I've lived",
+    "title": "Cairo → Berlin → Boston",
+    "intro": "Three cities, three languages, one very patient family. Follow the red ink."
+  },
+  "ball": {
+    "label": "my ball",
+    "kicker": "Football",
+    "title": "The thing that made Berlin home",
+    "intro": "I moved to Germany at ten without the language. Football didn't need one."
+  },
+  "globe": {
+    "label": "books & globe",
+    "kicker": "Development economics",
+    "title": "Why some loans change lives and others don't",
+    "intro": "What I've been reading, who I've talked to, and the questions I can't put down."
+  },
+  "boots": {
+    "label": "my boots",
+    "kicker": "Duke of Edinburgh's International Award",
+    "title": "Four sections, a lot of mud",
+    "intro": "Service, a skill, a sport, and an expedition that tested everyone's patience with maps."
+  },
+  "pennant": {
+    "label": "the Tufts pennant",
+    "kicker": "Tufts University",
+    "title": "Much to come",
+    "intro": "I'm a quantitative economics student at Tufts. I've only just arrived, so this corner of the room is still mostly empty wall."
+  },
+  "diary": {
+    "label": "my diary",
+    "kicker": "Blog",
+    "title": "Notes, half-finished thoughts, the odd argument",
+    "intro": "Mostly development economics and football, with Egypt and Germany in between."
+  },
+  "laptop": {
+    "label": "the laptop",
+    "kicker": "Contact",
+    "title": "Say hi",
+    "intro": "The quickest way to reach me is email. I read everything, eventually."
+  },
+  "lamp": {
+    "label": "the lamp",
+    "kicker": "Day / night",
+    "title": "Lamp",
+    "intro": "Click to switch the sun off."
+  },
+  "ui": {
+    "back": "back to the room",
+    "closeHint": "Esc"
+  }
+}

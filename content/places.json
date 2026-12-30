@@ -1,0 +1,41 @@
+[
+  {
+    "id": "cairo",
+    "name": "Cairo",
+    "country": "Egypt",
+    "years": "2008–2014",
+    "story": "Childhood in a big family where someone was always visiting, with friends all around.",
+    "photo": null,
+    "tookAway": "That a city of twenty million can still feel like a village when everyone around you knows your name.",
+    "map": {
+      "x": 0.78,
+      "y": 0.72
+    }
+  },
+  {
+    "id": "berlin",
+    "name": "Berlin",
+    "country": "Germany",
+    "years": "2014–2026",
+    "story": "Moved at ten. Learned German mostly on a football pitch, then properly at school. Club football, the IB at BBIS, and a second home I didn't plan on.",
+    "photo": null,
+    "tookAway": "How to be new somewhere, and how long it takes before you aren't.",
+    "map": {
+      "x": 0.6,
+      "y": 0.3
+    }
+  },
+  {
+    "id": "boston",
+    "name": "Boston",
+    "country": "USA",
+    "years": "2026–now",
+    "story": "Tufts, quantitative economics, and my first real winter without German central heating.",
+    "photo": null,
+    "tookAway": "Still finding out.",
+    "map": {
+      "x": 0.17,
+      "y": 0.4
+    }
+  }
+]

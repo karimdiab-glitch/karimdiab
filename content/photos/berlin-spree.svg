@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FB2C9"/><stop offset="1" stop-color="#F6E3B8"/></linearGradient>
+<filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .18 0"/></filter></defs>
+<rect width="600" height="600" fill="url(#s)"/><rect y="380" width="600" height="220" fill="#2B6371"/><rect x="0" y="250" width="600" height="130" fill="#B07A4F"/><rect x="430" y="120" width="16" height="140" fill="#3A3A40"/><circle cx="438" cy="150" r="30" fill="#5E6E78"/><rect x="30" y="270" width="40" height="70" fill="#F3E9D2" opacity=".5"/><rect x="120" y="270" width="40" height="70" fill="#F3E9D2" opacity=".5"/><rect x="210" y="270" width="40" height="70" fill="#F3E9D2" opacity=".5"/><rect x="300" y="270" width="40" height="70" fill="#F3E9D2" opacity=".5"/><rect x="390" y="270" width="40" height="70" fill="#F3E9D2" opacity=".5"/><rect x="480" y="270" width="40" height="70" fill="#F3E9D2" opacity=".5"/><rect x="570" y="270" width="40" height="70" fill="#F3E9D2" opacity=".5"/>
+<rect y="430" width="600" height="170" fill="" opacity="0"/>
+<rect width="600" height="600" filter="url(#g)"/>
+<text x="24" y="574" font-family="Georgia, serif" font-size="22" fill="#F3E9D2" opacity=".75">placeholder · Berlin</text></svg>

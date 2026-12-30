@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2B46F"/><stop offset="1" stop-color="#FBE3B0"/></linearGradient>
+<filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .18 0"/></filter></defs>
+<rect width="600" height="600" fill="url(#s)"/><circle cx="150" cy="170" r="40" fill="#FFF1C9"/><path d="M120 430 L300 200 L480 430Z" fill="#E3BC82"/><path d="M300 200 L480 430 L330 430Z" fill="#C99A5E"/><path d="M380 430 L470 320 L560 430Z" fill="#DDB079"/><rect y="430" width="600" height="170" fill="#D9A46C"/>
+<rect y="430" width="600" height="170" fill="" opacity="0"/>
+<rect width="600" height="600" filter="url(#g)"/>
+<text x="24" y="574" font-family="Georgia, serif" font-size="22" fill="#F3E9D2" opacity=".75">placeholder · Giza</text></svg>

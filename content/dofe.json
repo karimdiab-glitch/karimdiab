@@ -1,0 +1,41 @@
+{
+  "levelsTitle": "Completed all three levels",
+  "levels": [
+    "Bronze",
+    "Silver",
+    "Gold"
+  ],
+  "explainer": "The Duke of Edinburgh's International Award is a self-directed programme for young people. You pick an activity in each of four sections, commit to it for a set number of months (longer at higher levels), and an assessor signs off once you've done it. Nobody grades you against anyone else. You just have to keep showing up.",
+  "sectionsTitle": "The four sections",
+  "sections": [
+    {
+      "id": "service",
+      "name": "Service",
+      "link": {
+        "label": "Serve the City Berlin",
+        "href": "https://www.servethecity.net"
+      }
+    },
+    {
+      "id": "skill",
+      "name": "Skill"
+    },
+    {
+      "id": "physical",
+      "name": "Physical Recreation"
+    },
+    {
+      "id": "journey",
+      "name": "Adventurous Journey",
+      "detail": "An expedition at every level: Bronze, Silver and Gold."
+    }
+  ],
+  "stamp": "completed",
+  "gotTitle": "What I got from it",
+  "got": [
+    "Camaraderie",
+    "Persistence",
+    "Responsibility"
+  ],
+  "hoursSummary": "Over 285 hours across Service, Skill and Physical Recreation."
+}

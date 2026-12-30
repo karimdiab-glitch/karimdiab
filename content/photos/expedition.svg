@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FB0B8"/><stop offset="1" stop-color="#E8D5B0"/></linearGradient>
+<filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .18 0"/></filter></defs>
+<rect width="600" height="600" fill="url(#s)"/><path d="M0 420 L150 230 L260 360 L380 180 L600 420Z" fill="#46633A"/><path d="M0 600 V430 L600 400 V600Z" fill="#7A5443"/><path d="M280 430 l40 -70 l40 70z" fill="#C8643B"/>
+<rect y="430" width="600" height="170" fill="" opacity="0"/>
+<rect width="600" height="600" filter="url(#g)"/>
+<text x="24" y="574" font-family="Georgia, serif" font-size="22" fill="#F3E9D2" opacity=".75">placeholder · Expedition</text></svg>

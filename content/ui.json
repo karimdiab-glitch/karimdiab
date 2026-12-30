@@ -1,0 +1,37 @@
+{
+  "settings": "Settings",
+  "soundOn": "Sound on. Turn off",
+  "soundOff": "Sound off. Turn on",
+  "soundOnShort": "sound on",
+  "soundOffShort": "sound off",
+  "nightOn": "Night. Switch to golden hour",
+  "nightOff": "Golden hour. Switch to night",
+  "plainVersion": "plain version",
+  "objectsNav": "Objects in the room",
+  "loading": "Loading the room",
+  "loaderTitle": "Karim's room",
+  "skip": "skip",
+  "stuck": "This drawer is stuck.",
+  "reload": "Reload",
+  "orTry": "or try",
+  "thePlainVersion": "the plain version",
+  "close": "Close",
+  "map": {
+    "aria": "Hand-drawn map with a red dashed route from Cairo to Berlin to Boston",
+    "hint": "click an X",
+    "tookAway": "What I took from this place",
+    "north": "N"
+  },
+  "blog": {
+    "contents": "Contents",
+    "filter": "Filter by tag",
+    "missing": "That page seems to have been torn out.",
+    "cover": "Diary",
+    "coverName": "K. Diab"
+  },
+  "laptop": {
+    "greeting": "Say hi.",
+    "cv": "CV",
+    "download": "download CV ↓"
+  }
+}

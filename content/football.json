@@ -1,0 +1,37 @@
+{
+  "clubs": [
+    {
+      "name": "SC Minerva",
+      "story": "My first German club. I joined knowing maybe forty words of German, and half of them were football words. Turned out that was enough to get passed the ball."
+    },
+    {
+      "name": "SV Berolina Mitte",
+      "story": "Training three times a week, a game at the weekend, and a team that got closer the harder we trained."
+    }
+  ],
+  "school": {
+    "name": "BBIS varsity",
+    "detail": "Captain in grade 9.",
+    "story": "Mostly that meant looking after the new players, talking people into joining, and keeping players, parents and coaches on the same page."
+  },
+  "gaveTitle": "What football gave me in a new country",
+  "gave": [
+    {
+      "title": "A language before I had one",
+      "text": "On a pitch, 'hier!' and a raised hand work in every language. It was the first place in Berlin where I didn't feel like a guest."
+    },
+    {
+      "title": "Friends who didn't care where I was from",
+      "text": "They cared whether I tracked back. Fair enough."
+    },
+    {
+      "title": "A routine",
+      "text": "Training three times a week and a game at the weekend gave the move a rhythm when everything else was new."
+    }
+  ],
+  "tapHint": "tap the ball a few more times…",
+  "goal": {
+    "title": "GOAL!",
+    "sub": "Five touches. Somewhere a youth coach is nodding."
+  }
+}

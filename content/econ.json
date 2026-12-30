@@ -1,0 +1,84 @@
+{
+  "why": "I grew up in a city where most people I knew had never set foot in a bank but ran entire households on credit: from family, from shopkeepers, from savings circles. Development economics is the field that takes that seriously. I like that it asks small, specific questions (does this loan help this shop?) that add up to big ones.",
+  "research": {
+    "title": "Microfinance in Cairo",
+    "text": "I spent a summer in Cairo researching whether microcredit actually reduces poverty for Egypt's unbanked, talking to the people who lend the money and the people who borrow it.",
+    "orgs": [
+      "MNT Halan",
+      "EFG Tanmeyah",
+      "IFC"
+    ],
+    "did": [
+      "Interviewed five senior executives at MNT Halan, EFG Tanmeyah and the IFC about lending strategy, credit risk, and what credit costs people without a bank account.",
+      "Interviewed three loan applicants at an EFG Tanmeyah branch about what borrowing looks like from the other side of the desk.",
+      "Wrote a 15-page paper comparing the three lenders' models to work out when access to credit improves household outcomes, and when it doesn't."
+    ]
+  },
+  "programsTitle": "Programs",
+  "programs": [
+    {
+      "name": "Brown University",
+      "detail": "Microfinance"
+    },
+    {
+      "name": "Georgetown University",
+      "detail": "Economic policy"
+    },
+    {
+      "name": "University of Oxford",
+      "detail": "Development economics"
+    }
+  ],
+  "questionsTitle": "Questions I'm chasing",
+  "questions": [
+    "Why do repayment rates stay so high in group lending, and what does that cost the borrowers?",
+    "When a digital lender knows more about you than a bank ever did, who benefits?",
+    "Is a microloan mostly a business tool or mostly a household safety net? Does it matter?"
+  ],
+  "readingTitle": "On the shelf",
+  "readingHint": "click a spine",
+  "reading": [
+    {
+      "title": "Banker to the Poor",
+      "author": "Muhammad Yunus",
+      "color": "#A8322A",
+      "note": "Yunus's story of lending tiny sums to poor women in Bangladesh and building the Grameen Bank out of it. Where modern microfinance starts."
+    },
+    {
+      "title": "Poor Economics",
+      "author": "Abhijit Banerjee & Esther Duflo",
+      "color": "#1F4E5A",
+      "note": "Banerjee and Duflo use randomized trials to show how people living on very little actually make decisions about food, health, school and saving, and why grand theories about poverty so often miss."
+    },
+    {
+      "title": "Portfolios of the Poor",
+      "author": "Collins, Morduch, Rutherford & Ruthven",
+      "color": "#C8643B",
+      "note": "A year of financial diaries from households in Bangladesh, India and South Africa living on $2 a day or less. It shows how much juggling of small loans, savings and favours that takes."
+    },
+    {
+      "title": "Development as Freedom",
+      "author": "Amartya Sen",
+      "color": "#5E3B27",
+      "note": "Sen argues development should be measured by the freedoms people actually have (health, education, a political voice), not just by income."
+    },
+    {
+      "title": "The Bottom Billion",
+      "author": "Paul Collier",
+      "color": "#8A5A3B",
+      "note": "Collier on the fifty or so countries stuck at the bottom, and the traps that keep them there: conflict, natural resources, bad neighbours and bad governance."
+    },
+    {
+      "title": "Good Economics for Hard Times",
+      "author": "Abhijit Banerjee & Esther Duflo",
+      "color": "#2B6371",
+      "note": "Banerjee and Duflo point the same evidence-first approach at rich-country arguments: immigration, trade, inequality and growth."
+    },
+    {
+      "title": "Numbers Don't Lie",
+      "author": "Vaclav Smil",
+      "color": "#3B5B3A",
+      "note": "Seventy-one short essays that use hard numbers to test what we think we know about energy, food, population and technology."
+    }
+  ]
+}

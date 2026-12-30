@@ -1,0 +1,14 @@
+{
+  "email": "karim.diab@tufts.edu",
+  "links": [
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/karimdiab08"
+    }
+  ],
+  "cv": {
+    "label": "Download CV (PDF)",
+    "href": "/cv.pdf"
+  },
+  "note": "Based in Boston during term, Berlin and Cairo in between. Happy to talk development economics, research assistant roles, or football."
+}

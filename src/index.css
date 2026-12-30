@@ -1,0 +1,97 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-sand: #e8d5b0;
+  --color-terracotta: #c8643b;
+  /* terracotta darkened to pass WCAG AA for small text on parchment */
+  --color-rust: #9e4524;
+  --color-nile: #1f4e5a;
+  --color-parchment: #f3e9d2;
+  --color-ink: #1b1b1f;
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-hand: 'Caveat', 'Comic Sans MS', cursive;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: var(--color-ink);
+  color: var(--color-parchment);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+/* 3D object tooltip */
+.tooltip {
+  white-space: nowrap;
+  padding: 5px 11px 6px;
+  border-radius: 999px;
+  background: rgb(243 233 210 / 0.94);
+  color: var(--color-ink);
+  font: 500 13px/1 var(--font-sans);
+  letter-spacing: 0.01em;
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.28);
+  transform: translateY(-4px);
+  animation: tooltip-in 180ms ease-out;
+}
+@keyframes tooltip-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tooltip {
+    animation: none;
+  }
+}
+
+.font-hand {
+  font-family: var(--font-hand);
+}
+
+/* corkboard */
+.cork {
+  background-color: #b98b5a;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgb(255 255 255 / 0.07) 0 1px, transparent 2px),
+    radial-gradient(circle at 70% 60%, rgb(0 0 0 / 0.12) 0 1px, transparent 2px),
+    radial-gradient(circle at 40% 80%, rgb(0 0 0 / 0.1) 0 1.5px, transparent 2.5px);
+  background-size: 9px 9px, 13px 13px, 17px 17px;
+}
+
+/* lined diary paper: 32px rhythm matches leading-8 */
+.lined {
+  background-color: #fbf6ea;
+  background-image:
+    linear-gradient(90deg, transparent 38px, rgb(200 100 59 / 0.45) 38px 40px, transparent 40px),
+    repeating-linear-gradient(to bottom, transparent 0 31px, rgb(31 78 90 / 0.16) 31px 32px);
+  background-attachment: local;
+}
+@media (min-width: 768px) {
+  .lined {
+    background-image:
+      linear-gradient(90deg, transparent 54px, rgb(200 100 59 / 0.45) 54px 56px, transparent 56px),
+      repeating-linear-gradient(to bottom, transparent 0 31px, rgb(31 78 90 / 0.16) 31px 32px);
+  }
+}
+.diary-prose {
+  font-family: var(--font-display);
+  font-variation-settings: 'opsz' 14;
+}
+
+/* map story card paper */
+.paper-card {
+  background: radial-gradient(120% 120% at 30% 20%, #fbf3df, #ecd8ae);
+}
+.map-x:hover .map-x-ring,
+.map-x:focus-visible .map-x-ring {
+  opacity: 1;
+}
+.map-x:focus-visible text {
+  text-decoration: underline;
+}
